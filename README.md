@@ -2,41 +2,58 @@
 
 <img src="Resources/UPC-Logo.png" alt="Logo-UPC" width="180">
 
-## Universidad Peruana de Ciencias Aplicadas
+Universidad Peruana de Ciencias Aplicadas
 
-**Ingeniería de Software**
+Carrera de Ingeniería de Software
 
-**Ciclo:** 2026-20
-
-**Curso:** Aplicaciones Web
-
-**Sección:** 8074
-
-**Profesor:** Alex Humberto Sánchez Ponce
-
-
-----
-## Informe de Trabajo Final
-Equipo
-### NovaScale
-
-Proyecto
-### NovaLeads
-#### Relación de integrantes
 <br>
 
-| Nombre y Apellidos                | Código     |
-| :-------------------------------- | :--------- |
-| Johan Karl Bottger Salazar       | u202210735 |
-| Sergio Ruben Caldas Garcia      | u202411274 |
-| Lui Mathias Gamero Miranda      | u202419335 |
-| Renzo Paul Retuerto Zapata      | u202320328 |
-| Dario Alberto Romero Vilela      | u202419286|
+**1ASI030**
+
+**Aplicaciones Web**
+
+NRC
+
+**8074**
+
+**Informe del Trabajo final**
+
+Docente
+
+**Alex Humberto Sánchez Ponce**
+
+Equipo
+
+**NovaScale**
+
+Proyecto
+
+**NovaLeads**
+
+<br>
+
+**Integrantes**
+
+**Código     Apellidos y Nombres** 
+
+u202210735 Johan Karl Bottger Salazar
+
+u202411274 Sergio Ruben Caldas Garcia
+
+u202419335 Lui Mathias Gamero Miranda
+
+u202320328 Renzo Paul Retuerto Zapata
+
+u202419286 Dario Alberto Romero Vilela
+
+
+**Periodo 202620**
+
+**Diciembre 2026**
 
 
 </div>
 
-<br><div align="center"><h3> Noviembre 2026</h3></div><br>
 <div style="page-break-after: always;"></div>
 <div style="text-align: justify;"></div>
 
@@ -54,7 +71,8 @@ Proyecto
 | **2.0** | 01/10/2026 | - | Se modificó los capítulos existentes como parte del proceso de mejor continua. |
 | **2.1** | 08/10/2026 | - | Se desarrolló la sección 5.2.2 correspondiente al segundo Sprint. |
 | **3.0** | 12/11/2026 | - | Se modificó los capítulos existentes como parte del proceso de mejor continua.  |
-| **3.1** | 12/11/2026 | - | Se desarrolló la sección 5.2.3 correspondiente al tercer sprint Sprint. |
+| **3.1** | 12/11/2026 | - | Se desarrolló la sección 5.2.3 correspondiente al tercer Sprint. |
+| **4.1** | 1/12/2026 | - | Se desarrolló la sección 5.2.4 correspondiente al cuarto y final Sprint. |
 
 </div>
 <br>
@@ -167,7 +185,7 @@ Proyecto
       - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
       - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
     - [5.2.3. Sprint 3](#523-sprint-3)
-      - [5.2.3.1. Sprint Planning 2](#5231-sprint-planning-3)
+      - [5.2.3.1. Sprint Planning 4](#5231-sprint-planning-3)
       - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
       - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
       - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
@@ -175,6 +193,15 @@ Proyecto
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 3](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -208,30 +235,35 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <td colspan="3">Trabaja en equipo para proporcionar liderazgo en forma conjunta.</td>
 <td colspan="3" align="justify">
 <h4>Retuerto Zapata, Renzo Paul</h4>
-<b>AV1:</b><p>Sustentó y explicó de forma clara el diseño de la interfaz de usuario (UI), los flujos de interacción de las aplicaciones y la arquitectura orientada a dominios (EventStorming) ante el equipo y los evaluadores.</p>
-<b>TB1:</b><p>Sustentó la implementación de componentes clave del frontend de la Web Application (módulo de gestión de prospectos y pipeline de ventas), detallando la integración de la UI con la arquitectura modular en Vue.js, el uso de componentes de interfaz y el consumo de los endpoints RESTful para la sincronización de datos en tiempo real.</p>
-<b>AV2:</b><p>Lideró la integración técnica entre el frontend en Vue.js y los nuevos Web Services (RESTful API) desarrollados en ASP.NET Core. Además, coordinó la estructura y grabación de los videos About-the-Product y About-the-Team, guiando a sus compañeros en la presentación de funcionalidades y testimonios técnicos.</p>
+<b>AV1:</b><p>Estructuró y redactó la documentación correspondiente al diseño de interfaces (Landing Page y aplicaciones web), wireframes, wireflows, prototipos y el Design-Level EventStorming.</p>
+<b>TB1:</b><p>Codificó y estructuró las vistas y componentes principales de la aplicación web aplicando los lineamientos de diseño UI/UX acordados. Asimismo, redactó y documentó las evidencias de desarrollo (Development Evidence for Sprint Review) y ejecución correspondientes a las User Stories asignadas para el Sprint 2.</p>
+<b>AV2:</b><p>Planificó las tareas de consumo de la API durante el Sprint 3 y apoyó en la estructuración de la sección de Validación. Asumió la responsabilidad de consolidar los entregables audiovisuales de retrospectiva y promoción, asegurando que todos los integrantes participaran de forma equitativa.</p>
+<b>TB2:</b><p>Ejecutó los ajustes finales en el módulo de gestión de leads y en la integración con la API desplegada, verificando la estabilidad de los flujos principales y actualizando las evidencias técnicas, conclusiones y enlaces finales del informe.</p>
     
 <h4>Bottger Salazar, Johan Karl</h4>
 <b>AV1:</b><p>Explicó las secciones introductorias y la justificación de la solución propuesta en el pitch inicial del proyecto.</p>
 <b>TB1:</b><p>Definió con liderazgo las tareas a ser realizadas durante el desarrollo de la solución propuesta.</p>
 <b>AV2:</b><p>Organizó el proceso de mejora continua en el documento del proyecto.</p>
+<b>TB2:</b><p>Organizó el proceso de cierre junto al equipo de desarrollo con un objetivo de mejora continua del proyecto.</p>
 
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b><p>Sustentó y explicó de forma clara el análisis de experiencia (User Journey y Empathy Maps), el modelado de negocio (Big Picture EventStorming) y la configuración de despliegue (CI/CD) en la presentación audiovisual del proyecto. Además, formuló y condujo entrevistas directas con stakeholders del equipo de ventas.</p>
 <b>TB1:</b><p>Sustentó el desarrollo y la implementación del módulo de autenticación de la Web Application, detallando la estructuración de rutas, vistas y lógica de dominio en Vue.js. Asimismo, explicó el funcionamiento del pipeline automatizado de integración y entrega continua (CI/CD) para el despliegue del Frontend en la nube.</p>
 <b>AV2:</b><p>Participó en el desarrollo del backend de NovaLeads mediante la elaboración del módulo IdentityAccess, correspondiente a la gestión de identidad y acceso de usuarios dentro de la arquitectura del sistema. Asimismo, contribuyó a la documentación del proyecto mediante el diseño de preguntas para las entrevistas de validación dirigidas a los dos segmentos objetivo: responsables de startups y pymes, y equipos de ventas.</p>
+<b>TB2:</b><p>Participó en la revisión conjunta del informe y compartió observaciones sobre la claridad de las secciones de autenticación y validación. Su aporte a la mejora continua se centró en proponer ajustes puntuales y coordinar su revisión con el equipo, manteniendo la estructura y los acuerdos de trabajo de la entrega anterior.</p>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b>
 <p>Sustentó y explicó el diseño de la arquitectura de software de NovaLeads, incluyendo los diagramas de contexto, contenedores, componentes, clases y diseño de base de datos. Explicó la organización de los bounded contexts y la relación entre la Web Application, la REST API y la base de datos.</p>
 <b>TB1:</b><p>Explicó al equipo el funcionamiento de los dashboards de NovaLeads y cómo presentan las métricas comerciales para dueños y vendedores. Asimismo, comunicó su aporte al desarrollo de componentes del frontend de la Web Application.</p>
 <b>AV2:</b><p>Explicó el alcance y el avance del bounded context SalesManagement, relacionado con la gestión de ventas y la consulta de métricas comerciales. Grabó su intervención para el video About-the-Team, en la que presentó sus aportes, sus responsabilidades y su autoevaluación. Asimismo, definió los criterios de usabilidad, arquitectura de información y diseño inclusivo que orientan la evaluación heurística de NovaLeads.</p>
+<b>TB2:</b><p>Aplicó la mejora continua junto al equipo mediante la revisión del informe y la comunicación de observaciones sobre la claridad, consistencia y relación entre los artefactos del proyecto. Compartió los hallazgos de las seis entrevistas de validación y de la autoauditoría heurística de NovaLeads, explicando los problemas identificados, su severidad y las recomendaciones de solución. Su participación contribuyó a orientar la discusión de mejoras hacia las necesidades de los usuarios y a mantener una visión compartida de la calidad del producto y de sus evidencias.</p>
 
 <h4>Gamero Miranda, Lui Mathias</h4>
 <b>AV1:</b><p>Sustentó el proceso de descubrimiento de clientes (Needfinding) mediante las entrevistas realizadas, definió los perfiles de usuario (User Personas) y justificó la estrategia de precios SaaS, aportando además en la explicación técnica del desarrollo de la Landing Page.</p>
 <b>TB1:</b><p>Sustentó las correcciones aplicadas a la Landing Page (ajustes de estilos, navegación y diseño responsivo) y explicó la implementación de la arquitectura frontend basada en Domain-Driven Design para el módulo de conversaciones, detallando la separación funcional en capas aplicación, dominio, infraestructura y presentación.</p>
 <b>AV2:</b><p>Colaboró con el equipo en la revisión de las mejoras de la Landing Page y el frontend, así como en la preparación de la base compartida del backend de NovaLeads. Compartió observaciones sobre la relación entre la interfaz y los servicios, apoyando la distribución de responsabilidades para integrar los aportes de los distintos módulos.</p>
+<b>TB2:</b><p>Colaboró con el equipo en la revisión del frontend y su integración con el backend, compartiendo observaciones sobre las validaciones de formularios y la presentación de las conversaciones. Aportó a la mejora continua mediante la discusión de ajustes puntuales, procurando conservar el funcionamiento de las características ya implementadas.</p>
 </td>
 <td colspan="3" align="justify">
 <h4>Retuerto Zapata, Renzo Paul</h4>
@@ -243,21 +275,25 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Comunicó eficazmente el problema inicial y cómo la solución se alinea con los objetivos del cliente.<br><br>
 <b>TB1:</b> Comunicó de manera precisa el flujo de trabajo y sustentó las decisiones tomadas.<br><br>
 <b>AV2:</b> Comunicó y organizó efectivamente las áreas de mejora continua del documento del proyecto.<br><br>
+<b>TB2:</b><p>Comúnicó efectivamente la organización final del proyecto para el cierre de artefactos y documentación</p>
                                                                                                  
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b> Comunicó con eficacia tanto las necesidades operativas de los usuarios como las decisiones técnicas de infraestructura y estándares de código ante el equipo y los evaluadores.<br><br>
 <b>TB1:</b> Comunicó eficazmente la arquitectura técnica detrás del acceso seguro de los usuarios (login/registro) y demostró claridad y fluidez al explicar el flujo de despliegue continuo de la aplicación ante los evaluadores.<br><br>
 <b>AV2:</b> Contribuyó al avance del proyecto mediante su participación en el desarrollo del módulo IdentityAccess del backend y en la elaboración de las preguntas de validación de NovaLeads. Estos aportes permitieron colaborar en el desarrollo técnico de la solución y en la preparación de actividades orientadas a evaluar la experiencia de los usuarios de ambos segmentos objetivo.<br><br>
+<b>TB2:</b> La revisión compartida de sus aportes reforzó la comunicación y la toma de decisiones del equipo. Reconoció que la mejora continua también consiste en revisar lo que ya funciona, conservar las prácticas útiles y acordar ajustes que mantengan la coherencia del proyecto.<br><br>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b> Comunicó con eficacia las decisiones de arquitectura de NovaLeads, justificando la separación de responsabilidades entre los componentes del sistema y los bounded contexts del dominio.<br><br>
 <b>TB1:</b> Comunicó con claridad al equipo el propósito de los dashboards, la organización de sus indicadores y su contribución al frontend, relacionando las decisiones de interfaz con las necesidades de los usuarios.<br><br>
 <b>AV2:</b> Comunicó con claridad sus aportes al backend y a la mejora continua del informe, relacionando SalesManagement con las necesidades de dueños y vendedores. Su intervención en About-the-Team permitió explicar su participación y reconocer oportunidades de mejora en la coordinación y en la coherencia entre el código, la documentación y las evidencias.<br><br>
+<b>TB2:</b> Su aporte a la mejora continua fortaleció el trabajo colaborativo al comunicar de manera fundamentada las observaciones de la validación y de la evaluación heurística. Reconoció que el liderazgo compartido requiere escuchar los aportes de sus compañeros, contrastar las observaciones con las evidencias y comunicar con claridad los ajustes necesarios. Esta experiencia reforzó su capacidad para contribuir a decisiones conjuntas y promover la coherencia entre la solución desarrollada, la documentación y las necesidades de los usuarios.<br><br>
 
 <h4>Gamero Miranda, Lui Mathias</h4>
 <b>AV1:</b> Comunicó con claridad los hallazgos de la investigación de usuarios y defendió las decisiones comerciales y logísticas (gestión de configuración) del proyecto ante el equipo y los evaluadores.<br><br>
 <b>TB1:</b> Explicó con claridad las decisiones de refactorización visual en la Landing Page y la estructuración técnica del cliente web.<br><br>
 <b>AV2:</b> Reforzó la comunicación con sus compañeros al revisar las necesidades de integración entre el frontend y el backend. Su participación permitió compartir dificultades y propuestas de mejora, contribuyendo a la toma de decisiones conjunta y a mantener objetivos comunes.<br><br>
+<b>TB2:</b> El intercambio de observaciones favoreció la coordinación de los cambios y el mantenimiento de objetivos comunes. Su participación reforzó la importancia de revisar la experiencia de uso de forma conjunta y comunicar los ajustes antes de incorporarlos a la solución.<br><br>
 </td>
 </tr>
 <tr>
@@ -267,53 +303,64 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Estructuró y redactó la documentación correspondiente al diseño de interfaces (Landing Page y aplicaciones web), wireframes, wireflows, prototipos y el Design-Level EventStorming.</p>
 <b>TB1:</b><p>Codificó y estructuró las vistas y componentes principales de la aplicación web aplicando los lineamientos de diseño UI/UX acordados. Asimismo, redactó y documentó las evidencias de desarrollo (Development Evidence for Sprint Review) y ejecución correspondientes a las User Stories asignadas para el Sprint 2.</p>
 <b>AV2:</b><p>Planificó las tareas de consumo de la API durante el Sprint 3 y apoyó en la estructuración de la sección de Validación. Asumió la responsabilidad de consolidar los entregables audiovisuales de retrospectiva y promoción, asegurando que todos los integrantes participaran de forma equitativa.</p>
+<b>TB2:</b><p>Ejecutó los ajustes finales en el módulo de gestión de leads y en la integración con la API desplegada, verificando la estabilidad de los flujos principales y actualizando las evidencias técnicas, conclusiones y enlaces finales del informe.</p>
 
 <h4>Bottger Salazar, Johan Karl</h4>
 <b>AV1:</b><p>Explicó las secciones introductorias y la justificación de la solución propuesta en el pitch inicial del proyecto.</p>
 <b>TB1:</b><p>Definió y comunicó con liderazgo las tareas necesarias para los objetivos establecidos.</p>
 <b>AV2:</b><p>Estructuró el desarrollo del tercer sprint del proyecto, para los objetivos definidos.</p>  
+<b>AV2:</b><p>Participó activamente en el planeamiento del cierre del proyecto según los objetivos definidos.</p>  
+
 
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b><p>Estructuró y redactó la documentación correspondiente a las secciones 2.3.3. User Journey Mapping, 2.3.4. Empathy Mapping, y 2.4. Big Picture EventStorming, así como las normativas técnicas en 5.1.3. Source Code Style Guide & Conventions y 5.1.4. Software Deployment Configuration.</p>
 <b>TB1:</b><p>Estructuró y documentó el código fuente del flujo de autenticación, detallando las rutas e interfaces de usuario. Además, redactó las evidencias de ejecución del Sprint 2 y la configuración final del entorno de despliegue automatizado (Software Deployment Evidence).</p>
 <b>AV2:</b><p>Desarrolló y organizó el módulo IdentityAccess del backend de NovaLeads, siguiendo la estructura modular establecida para los componentes de la solución. Adicionalmente, estructuró y redactó las preguntas correspondientes a la sección 5.3.1. Diseño de Entrevistas, contemplando las funcionalidades de la plataforma y las necesidades de los dos segmentos objetivo.</p>
+<b>TB2:</b><p>Organizó la revisión de sus aportes documentales, considerando la relación entre las preguntas de validación, las funcionalidades descritas y los objetivos del proyecto. Priorizó ajustes de redacción y consistencia como parte de la mejora continua, sin plantear una reestructuración del contenido desarrollado en la entrega anterior.</p>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b>
 <p>Estructuró y redactó la documentación correspondiente a la arquitectura de software de NovaLeads, incluyendo los diagramas C4, los diagramas de clases por bounded context y los diagramas de diseño de base de datos.</p>
 <b>TB1:</b><p>Desarrolló los dashboards y apoyó parcialmente la implementación del frontend. Organizó la presentación de los indicadores comerciales en la interfaz para que dueños y vendedores puedan consultar la información de forma comprensible.</p>
 <b>AV2:</b><p>Incorporó los archivos del bounded context SalesManagement en la rama feature/sales-management, organizados en las capas de aplicación, dominio, infraestructura e interfaces. Trabajó en la mejora continua de sus secciones del informe y grabó su testimonio para About-the-Team. Además, preparó la estructura de la evaluación heurística y definió el registro de evidencias, la escala de severidad y las recomendaciones conforme al formato del proyecto.</p>
+<b>TB2:</b><p>Consolidó y revisó la documentación de las seis entrevistas de validación y de la autoauditoría heurística, organizando las referencias de las sesiones, las observaciones, la escala de severidad y las recomendaciones de mejora. Aplicó criterios de claridad y consistencia al revisar sus aportes al informe, considerando la relación entre el análisis Lean UX, los diagramas de arquitectura y la evaluación de la experiencia de uso. Asimismo, apoyó al equipo en la identificación y comunicación de ajustes puntuales para mantener ordenados los entregables y dar continuidad al proceso de mejora del proyecto.</p>
 
 <h4>Gamero Miranda, Lui Mathias</h4>
 <b>AV1:</b><p>Redaccion del análisis de las entrevistas, estructuró la documentación de los User Personas y el análisis competitivo, además de definir las herramientas de Project Management y SCM, contribuyendo también en la codificación y traducción de la Landing Page.</p>
 <b>TB1:</b><p>Documentó las correcciones visuales de la Landing Page y estructuró el código de la arquitectura del frontend aplicando principios de diseño modular y Domain-Driven Design.</p>
 <b>AV2:</b><p>Participó en las correcciones de navegación, traducciones y presentación de la aplicación web. Organizó los componentes Shared, OrganizationManagement y los recursos de traducción del backend.</p>
+<b>TB2:</b><p>Revisó la consistencia entre las validaciones de la interfaz y las respuestas del backend, así como la presentación de mensajes y archivos adjuntos. Organizó los ajustes de mejora continua para comprobar su funcionamiento y mantener la correspondencia entre la aplicación y lo descrito en el informe.</p>
 </td>
 <td colspan="3" align="justify">
 <h4>Retuerto Zapata, Renzo Paul</h4>
 <b>AV1:</b> Consolidó los entregables de diseño visual, prototipado y arquitectura de software en un texto claro, formal y académicamente riguroso.<br><br>
 <b>TB1:</b> Consolidó el código del frontend y la documentación técnica del sprint de manera ordenada y oportuna, asegurando el cumplimiento de los estándares de código, la calidad de la interfaz y los objetivos planificados dentro del equipo de desarrollo.<br><br>
 <b>AV2:</b> Consolidó los entregables de video y el código de integración del Sprint 3 de manera organizada, apoyando a sus compañeros en la resolución de conflictos técnicos y manteniendo un ritmo de trabajo constante para cumplir los objetivos de la iteración a tiempo.<br><br>
+<b>TB2:</b> Logró cerrar el ciclo de desarrollo e integración de manera ordenada, garantizando que la solución web desplegada cumpla con los objetivos funcionales, visuales y de calidad acordados por el equipo.<br><br>
 
 <h4>Bottger Salazar, Johan Karl</h4>
 <b>AV1:</b> Comunicó eficazmente el problema inicial y cómo la solución se alinea con los objetivos del cliente.<br><br>
 <b>TB1:</b> Solidificó los artefactos del proyecto según la estructura Ágil de la solución.<br><br>
 <b>AV2:</b> Concretó el desarrollo del tercer sprint.<br><br>
+<b>TB2:</b> Llevó a cabo el cierre efectivo del proyecto según la estructura ágil y los objetivos establecidos en cada iteración.<br><br>
 
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b> Consolidó los entregables de análisis de negocio, modelado de eventos y guías de arquitectura de despliegue en un texto claro, formal y académicamente riguroso.<br><br>
 <b>TB1:</b> Consolidó la documentación técnica del código frontend y la infraestructura de despliegue de manera estructurada, logrando un texto riguroso que permite al equipo y a los revisores replicar o entender la configuración en la nube.<br><br>
 <b>AV2:</b> Contribuyó al cumplimiento de las actividades de la entrega mediante la organización del módulo IdentityAccess y la elaboración de las preguntas de entrevistas de validación. Su participación permitió avanzar en la implementación del backend y en la documentación del Chapter 5, manteniendo una estructura organizada y alineada con los objetivos del proyecto.<br><br>
+<b>TB2:</b> Su participación contribuyó a mantener una documentación organizada y alineada con el trabajo del equipo. La revisión de consistencia permitió orientar la mejora continua hacia ajustes concretos, preservando los avances previos y manteniendo el cumplimiento de las responsabilidades asignadas.<br><br>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b> Consolidó la documentación de arquitectura de NovaLeads, incluyendo los diagramas C4, los diagramas de clases por bounded context y el diseño de base de datos, en un documento claro, consistente y alineado con los requerimientos del informe académico.<br><br>
 <b>TB1:</b> Contribuyó a comunicar de forma clara los resultados comerciales mediante los dashboards y apoyó el desarrollo del frontend, facilitando que los usuarios interpreten sus métricas y consulten la información relevante en la aplicación.<br><br>
 <b>AV2:</b> Contribuyó al avance del Sprint 3 mediante su trabajo en SalesManagement y la revisión de sus aportes documentales. La preparación de la evaluación heurística estableció una estructura para registrar problemas y priorizar mejoras, mientras que su autoevaluación permitió identificar la necesidad de mantener alineados la implementación, el informe y las evidencias de cada entrega.<br><br>
+<b>TB2:</b> La organización de las evidencias y la revisión de consistencia contribuyeron a una documentación más clara y útil para el equipo. La evaluación de las entrevistas y de los hallazgos heurísticos permitió sustentar las recomendaciones de mejora y relacionarlas con la experiencia de los usuarios. Como aprendizaje, comprendió que cumplir los objetivos del proyecto también implica revisar los resultados, incorporar observaciones y mantener la trazabilidad entre lo realizado, lo documentado y las oportunidades de mejora identificadas.<br><br>
 
 <h4>Gamero Miranda, Lui Mathias</h4>
 <b>AV1:</b> Consolidó la investigación de UX, la estrategia comercial y los lineamientos de gestión de código en un documento formal, riguroso y alineado a los requerimientos del informe académico.<br><br>
 <b>TB1:</b> Consolidó la implementación del código fuente del frontend y las mejoras en la interfaz web bajo estándares limpios, legibles y debidamente estructurados conforme a los requerimientos de la arquitectura del software.<br><br>
 <b>AV2:</b> Sus aportes al frontend, a la estructura compartida del backend y a la preparación de la validación contribuyeron al avance de las actividades del Sprint 3. Fortaleció la organización de sus responsabilidades y reconoció la importancia de coordinar los cambios con el equipo para mantener coherencia entre la implementación y las necesidades de los usuarios.<br><br>
+<b>TB2:</b> La revisión de los flujos de uso contribuyó a consolidar la solución mediante mejoras puntuales en su claridad y consistencia. Reconoció la importancia de comprobar los cambios y mantener alineados el frontend, el backend y la documentación, preservando el trabajo desarrollado por el equipo.<br><br>
 </td>
 </tr>
 </tbody>
@@ -2051,12 +2098,125 @@ Se incluye la evidencia de despliegue:
 URL Backend (considerar startup): [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
 
 #### 5.2.3.8. Team Collaboration Insights for Sprint Review
-Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 2:
+Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 3:
 
 <img src="Resources/Chapter5/sprint3/collab1.png"/>
 <img src="Resources/Chapter5/sprint3/collab2.png"/>
 
 
+
+
+### 5.2.4. Sprint 4
+En esta sección se registra y explica el avance obtenido durante el cuarto y último ciclo de desarrollo (Sprint 4), abarcando la mejora de los productos de software finales, la validación y el trabajo colaborativo del equipo. Se incluyen los detalles de planificación, los líderes de cada aspecto, el backlog comprometido y las evidencias de ejecución, documentación y despliegue del trabajo completado.
+
+#### 5.2.4.1. Sprint Planning 4
+Durante esta sesión, se seleccionaron las Historias de Usuario más prioritarias del Product Backlog para definir el objetivo central de la iteración. A continuación, se presenta el cuadro resumen con los detalles y acuerdos de esta reunión:
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-16 |
+| **Time** | 21:00 PM |
+| **Location** | Reunión virtual (Google Meet) |
+| **Prepared By** | Bottger Salazar, Johan Karl |
+| **Attendees (to planning meeting)** | Johan, Renzo, Sergio, Lui, Dario |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 el equipo logró completar la primera versión funcional del backend web service y una nueva versión de los artefactos previamente entregados. Se cumplió el objetivo principal del sprint de la primera plataforma web service operacional de NovaLeads. |
+| **Sprint 3 Retrospective Summary** | La comunicación entre integrantes fue constante y facilitó la integración temprana. Mantener documentación y estándares técnicos actualizados durante el sprint. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Contexto:** El equipo decidió enfocar el trabajo en el desarrollo de funcionalidades finales y la mejora continua de artefactos. <br><br> **Sprint Goal:**<br>*"Our focus is on delivering a final polished version of the NovaLeads system while improving the quality, usability, and stability of artifacts created during previous sprints.
+We believe this delivers a more complete digital experience to administrators and prospective customers by providing a final fully functional array of services.
+This will be confirmed when users can access the fully deployed service through our frontend, navigate the improved Landing Page and frontend web application without usability issues, and interact successfully over the first backend modules in a production-like environment."* |
+| **Sprint 4 Velocity** |  108 Story Points. (Velocidad estimada basada en la capacidad inicial del equipo para configurar los entornos). |
+| **Sum of Story Points** |  108 Story Points. |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección se presenta la **Leadership-and-Collaboration Matrix (LACX)**. Esta matriz detalla los líderes (L) y colaboradores (C) para cada aspecto clave del Sprint, asegurando una comunicación clara y una distribución de responsabilidades eficiente para el proyecto. La organización está directamente relacionada con la selección de tareas (*tasks*) que se desarrollarán durante el Sprint.
+
+| Team Member (First Name, Last Name) | GitHub Username | ConversationManagement | Documentation| ContinuousImprovement | ProductPresentation | QA & Deployment |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Lui Mathias Gamero Miranda | lug07m | L | C | C | C | L |
+| Dario Alberto Romero Vilela | patatitis9-alt | C | L | C | C | C |
+| Johan Karl Bottger Salazar | Deskjobo | C | C | C | C | L |
+| Sergio Ruben Caldas Garcia | Sergiocaldas10 | C | C | L | C | C |
+| Renzo Paul Retuerto Zapata | Renzoocf | C | C | C | L | C |
+
+#### 5.2.4.3. Sprint Backlog 4
+Durante el cuarto y último sprint, el equipo se centró en desarrollar la versión final de los productos, organizando y distribuyendo tareas en el tablero de Sprint de acuerdo con las habilidades de cada integrante.
+
+##### Sprint 4 - Tareas Asignadas
+
+| User Story | Título | Work-Item / Task | Título | Descripción | Est. (Hrs) | Asignado | Status |
+| :--- | :--- | :--- | :--- | :--- | ---: | :--- | :--- |
+| HU-14 | Creación automática de contactos | T-01 | Mejorar recepción de mensajes de email | Revisar y optimizar el procesamiento de mensajes entrantes recibidos mediante la integración de correo electrónico. | 4 | Renzo | To Do |
+| HU-14 | Creación automática de contactos | T-02 | Optimizar identificación de contactos existentes | Mejorar la búsqueda de contactos para identificar si el remitente ya se encuentra registrado en el sistema. | 4 | Dario | To Do |
+| HU-14 | Creación automática de contactos | T-03 | Mejorar creación automática de contactos | Optimizar el registro automático de contactos nuevos utilizando la información disponible del mensaje recibido. | 4 | Renzo | To Do |
+| HU-14 | Creación automática de contactos | T-04 | Validar persistencia y consistencia de contactos | Ejecutar pruebas para verificar que los contactos nuevos se registren correctamente y que los existentes se conserven. | 4 | Dario | To Do |
+| HU-15 | Visualización de conversaciones | T-05 | Mejorar consulta de conversaciones | Optimizar la recuperación de conversaciones vinculadas a los contactos del vendedor autenticado. | 4 | Johan | To Do |
+| HU-15 | Visualización de conversaciones | T-06 | Optimizar consulta del historial de mensajes | Mejorar la recuperación del historial de mensajes correspondiente a una conversación seleccionada. | 4 | Lui | To Do |
+| HU-15 | Visualización de conversaciones | T-07 | Validar acceso al historial de conversaciones | Implementar y verificar las restricciones de acceso para que cada vendedor consulte únicamente las conversaciones autorizadas. | 4 | Johan | To Do |
+| HU-15 | Visualización de conversaciones | T-08 | Ejecutar pruebas de historial de mensajes | Verificar la correcta recuperación del historial y el comportamiento ante conversaciones sin mensajes registrados. | 4 | Lui | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-09 | Mejorar detección de nuevos mensajes | Optimizar el procesamiento de mensajes entrantes para identificar oportunamente nuevas comunicaciones. | 4 | Johan | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-10 | Mejorar generación de notificaciones | Optimizar la generación de notificaciones asociadas a los nuevos mensajes recibidos. | 4 | Sergio | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-11 | Validar destinatarios de notificaciones | Verificar que las notificaciones se generen únicamente para los usuarios autorizados a recibir los mensajes de la conversación. | 4 | Johan | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-12 | Ejecutar pruebas de notificaciones | Validar la generación y asociación de notificaciones ante la recepción de nuevos mensajes en conversaciones activas. | 4 | Sergio | To Do |
+| HU-17 | Temporizador de conversaciones | T-13 | Mejorar cálculo del tiempo sin respuesta | Optimizar el cálculo del tiempo transcurrido desde la recepción de un mensaje pendiente de respuesta. | 4 | Sergio | To Do |
+| HU-17 | Temporizador de conversaciones | T-14 | Validar actualización del temporizador | Verificar que el tiempo pendiente se actualice correctamente mientras la conversación no recibe una respuesta del vendedor. | 4 | Renzo | To Do |
+| HU-17 | Temporizador de conversaciones | T-15 | Mejorar identificación de mensajes pendientes | Optimizar la identificación de conversaciones que tienen mensajes recibidos pendientes de respuesta. | 4 | Sergio | To Do |
+| HU-17 | Temporizador de conversaciones | T-16 | Ejecutar pruebas del temporizador | Validar el cálculo y la información proporcionada por el temporizador en diferentes estados de conversación. | 4 | Renzo | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-17 | Mejorar cálculo de prioridad automática | Optimizar la asignación de prioridad según el tiempo transcurrido sin respuesta y el umbral configurado. | 4 | Dario | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-18 | Mejorar actualización de prioridades | Optimizar la actualización de la prioridad de las conversaciones cuando se supera el tiempo establecido. | 4 | Sergio | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-19 | Validar asignación de prioridades | Verificar que las conversaciones reciban la prioridad correspondiente al superar el umbral de tiempo definido. | 4 | Dario | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-20 | Ejecutar pruebas de prioridad automática | Probar el comportamiento de las prioridades en conversaciones con y sin mensajes pendientes de respuesta. | 4 | Sergio | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-21 | Mejorar ordenamiento de conversaciones | Optimizar la consulta y presentación de conversaciones según los criterios de ordenamiento disponibles. | 4 | Lui | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-22 | Optimizar filtros por prioridad y etiquetas | Mejorar las consultas para filtrar conversaciones según su prioridad y las etiquetas asociadas. | 4 | Renzo | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-23 | Mejorar filtrado de conversaciones por vendedor | Optimizar la consulta de conversaciones asignadas a vendedores específicos, considerando los permisos del usuario dueño. | 4 | Lui | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-24 | Ejecutar pruebas de filtros y ordenamiento | Validar los resultados de las consultas utilizando diferentes combinaciones de prioridad, etiquetas y vendedor. | 4 | Renzo | To Do |
+| TS-05 | API de conversaciones | T-25 | Mejorar endpoints de consulta de conversaciones | Optimizar los endpoints RESTful para consultar conversaciones y recuperar el historial de mensajes asociado a los contactos. | 4 | Johan | To Do |
+| TS-05 | API de conversaciones | T-26 | Validar autorización y respuestas de la API | Ejecutar pruebas de acceso autorizado y no autorizado, así como de conversaciones inexistentes, verificando las respuestas HTTP correspondientes. | 4 | Lui | To Do |
+| TS-07 | Manejo de errores y respuestas HTTP | T-27 | Mejorar manejo estandarizado de errores | Revisar y optimizar el manejo centralizado de excepciones y las respuestas HTTP de los servicios de mensajería y conversaciones. | 4 | Dario | To Do |
+
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+El principal avance durante el Sprint 4 fue la mejora continua de los artefactos desarrollados a lo largo del ciclo de vida del producto del Backend Web Services del producto. 
+A continuación, se presentan los commits más importantes del Sprint, los cuales muestran el ciclo de vida del proyecto, y toda la información que se usó para el desarrollo.
+
+| Repository | Branch | Commit ID | Message | Body | Commit Date  |
+|---|---|---|---|---|---|
+| novascale-webapp | develop | e4d04e0478f7a3927c0f355e9ebdcc8a63ed664b | feat(conversations): integrate Gmail messaging and improve form validation | - | 26-11-2026 |
+| novascale-platform | develop | 59683bdf1c46771ea3a9767fc2efcc3e9cf81773 | feat(conversations): integrate Gmail messaging and improve validation | - | 26-11-2026 |
+
+
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+Se incluyen capturas detalladas de la ejecución del feature Conversation como evidencia.
+
+<img src="Resources/Chapter5/sprint4/execution1.png"/>
+<img src="Resources/Chapter5/sprint4/execution2.png"/>
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+Se incluyen capturas detalladas de la documentación del Backend Web Services. Se utilizó Scalar para la documentación de servicios.
+
+<img src="Resources/Chapter5/sprint4/services.png"/>
+
+Url backend con documentación en scalar : [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+El despliegue del Backend Web Service se realizó en el servicio de Render, se seleccionó esta alternativa debido a su rapidez de despliegue y accesibilidad. La base de datos se desplegó en Aiven debido a su accesibilidad en costo para el alcance del proyecto y facilidad de anclaje. Además, se renovó el despliegue de los artefactos existentes: Landing Page, Frontend Web Application.
+
+Se incluye la evidencia de despliegue:
+
+<img src="Resources/Chapter5/sprint4/deployment1.png"/>
+<img src="Resources/Chapter5/sprint4/deployment2.png"/>
+
+URL Backend (considerar startup): [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
+
+#### 5.2.4.8. Team Collaboration Insights for Sprint Review
+Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 4:
+
+<img src="Resources/Chapter5/sprint4/collab1.png"/>
 
 
 
@@ -2149,7 +2309,7 @@ A continuación, se presenta el registro de las entrevistas de validación reali
 - **Edad:** 22 años
 - **Distrito:** San Borja, Lima
 - **Fecha:** 13 de noviembre de 2026
-- **Enlace del video (Microsoft Stream):** — Inicio: `00:00` | Duración: `[04:15]`
+- **Enlace del video (Microsoft Stream):** [Ver Video de entrevista 6](https://drive.google.com/file/d/1ClsFLPzkOCOiOIvmpYjTFrbdQRzO7__-/view?usp=sharing) — Inicio: `00:00` | Duración: `[05:29]`
 - **Evidencia visual:** ![Entrevista 6 - Segmento 2: Sebastian De Las Casas y Johan Karl Bottger durante la sesión de validación](Resources/Chapter5/entrevistas/6.png)
 - **Resumen de la entrevista:** El entrevistado se le presentó el flujo estándar para miembros de equipo de ventas, demostrando la sencillez y fluidez del proceso. Comentó en los colores, similarmente a otros entrevistados, sin embargo, consideró el valor agregado del sistema como mayormente positivo.
 
@@ -2388,11 +2548,11 @@ En esta sección se presenta el video explicativo y demostrativo de **NovaLeads*
 
 * **Título del video:** NovaLeads - Video About-the-Product
 * **Plataforma:** Microsoft Stream (SharePoint UPC) / YouTube
-* **Enlace de visualización (Microsoft Stream):** [Ver Video About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320328_upc_edu_pe/IQCJaPj1JNEoToIZdQMDglykAeuwLMK5tVDMfuZIhQH02T0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HQOQMv)
-* **Enlace de visualización (YouTube):** [Ver Video About-the-Product en YouTube](https://youtu.be/Sn5wpiUlpns)
+* **Enlace de visualización (Microsoft Stream):** [Ver Video About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202210735_upc_edu_pe/IQBgjjxnG-ZfQYbctd3pFdj_AYFHDejJXISY5isS19sLVao?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=2xNs1e)
+* **Enlace de visualización (YouTube):** [Ver Video About-the-Product en YouTube](https://youtu.be/wwv1mX9vykE)
 
 <p align="center">
-  <a href="https://youtu.be/Sn5wpiUlpns">
+  <a href="https://youtu.be/wwv1mX9vykE">
     <img src="https://img.youtube.com/vi/Sn5wpiUlpns/maxresdefault.jpg" width="800" alt="Vista previa del Video About-the-Product en YouTube - NovaLeads"/>
   </a>
 </p>
@@ -2406,6 +2566,7 @@ En esta sección se presenta el video explicativo y demostrativo de **NovaLeads*
    - Directorio de contactos y visualización de conversaciones.
    - Dashboard comercial con métricas e indicadores de rendimiento en tiempo real.
 4. **Resumen técnico:** Tecnologías utilizadas (Vue.js, PrimeVue, ASP.NET Core REST API, MySQL) y despliegue continuo en la nube.
+5. **Testimonios:** Testimonios de segmentos objetivos Equipos de Ventas y Dueños de Startups y Pymes.
 
 ## Video About-the-Team
 
