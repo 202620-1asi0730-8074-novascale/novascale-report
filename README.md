@@ -2548,11 +2548,11 @@ En esta sección se presenta el video explicativo y demostrativo de **NovaLeads*
 
 * **Título del video:** NovaLeads - Video About-the-Product
 * **Plataforma:** Microsoft Stream (SharePoint UPC) / YouTube
-* **Enlace de visualización (Microsoft Stream):** [Ver Video About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320328_upc_edu_pe/IQCJaPj1JNEoToIZdQMDglykAeuwLMK5tVDMfuZIhQH02T0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HQOQMv)
-* **Enlace de visualización (YouTube):** [Ver Video About-the-Product en YouTube](https://youtu.be/Sn5wpiUlpns)
+* **Enlace de visualización (Microsoft Stream):** [Ver Video About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202210735_upc_edu_pe/IQBgjjxnG-ZfQYbctd3pFdj_AYFHDejJXISY5isS19sLVao?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=2xNs1e)
+* **Enlace de visualización (YouTube):** [Ver Video About-the-Product en YouTube](https://youtu.be/wwv1mX9vykE)
 
 <p align="center">
-  <a href="https://youtu.be/Sn5wpiUlpns">
+  <a href="https://youtu.be/wwv1mX9vykE">
     <img src="https://img.youtube.com/vi/Sn5wpiUlpns/maxresdefault.jpg" width="800" alt="Vista previa del Video About-the-Product en YouTube - NovaLeads"/>
   </a>
 </p>
@@ -2566,6 +2566,7 @@ En esta sección se presenta el video explicativo y demostrativo de **NovaLeads*
    - Directorio de contactos y visualización de conversaciones.
    - Dashboard comercial con métricas e indicadores de rendimiento en tiempo real.
 4. **Resumen técnico:** Tecnologías utilizadas (Vue.js, PrimeVue, ASP.NET Core REST API, MySQL) y despliegue continuo en la nube.
+5. **Testimonios:** Testimonios de segmentos objetivos Equipos de Ventas y Dueños de Startups y Pymes.
 
 ## Video About-the-Team
 
