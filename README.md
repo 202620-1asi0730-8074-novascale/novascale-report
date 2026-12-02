@@ -2198,7 +2198,7 @@ Se incluyen capturas detalladas de la ejecución del feature Conversation como e
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
 Se incluyen capturas detalladas de la documentación del Backend Web Services. Se utilizó Scalar para la documentación de servicios.
 
-<img src="Resources/Chapter5/sprint4/services1.png"/>
+<img src="Resources/Chapter5/sprint4/services.png"/>
 
 Url backend con documentación en scalar : [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
 
@@ -2216,8 +2216,7 @@ URL Backend (considerar startup): [https://novascale-platform.onrender.com/scala
 #### 5.2.4.8. Team Collaboration Insights for Sprint Review
 Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 4:
 
-<img src="Resources/Chapter5/sprint3/collab1.png"/>
-<img src="Resources/Chapter5/sprint3/collab2.png"/>
+<img src="Resources/Chapter5/sprint4/collab1.png"/>
 
 
 
@@ -2310,7 +2309,7 @@ A continuación, se presenta el registro de las entrevistas de validación reali
 - **Edad:** 22 años
 - **Distrito:** San Borja, Lima
 - **Fecha:** 13 de noviembre de 2026
-- **Enlace del video (Microsoft Stream):** — Inicio: `00:00` | Duración: `[04:15]`
+- **Enlace del video (Microsoft Stream):** [Ver Video de entrevista 6](https://drive.google.com/file/d/1ClsFLPzkOCOiOIvmpYjTFrbdQRzO7__-/view?usp=sharing) — Inicio: `00:00` | Duración: `[05:29]`
 - **Evidencia visual:** ![Entrevista 6 - Segmento 2: Sebastian De Las Casas y Johan Karl Bottger durante la sesión de validación](Resources/Chapter5/entrevistas/6.png)
 - **Resumen de la entrevista:** El entrevistado se le presentó el flujo estándar para miembros de equipo de ventas, demostrando la sencillez y fluidez del proceso. Comentó en los colores, similarmente a otros entrevistados, sin embargo, consideró el valor agregado del sistema como mayormente positivo.
 
