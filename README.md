@@ -221,6 +221,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Sustentó y explicó de forma clara el análisis de experiencia (User Journey y Empathy Maps), el modelado de negocio (Big Picture EventStorming) y la configuración de despliegue (CI/CD) en la presentación audiovisual del proyecto. Además, formuló y condujo entrevistas directas con stakeholders del equipo de ventas.</p>
 <b>TB1:</b><p>Sustentó el desarrollo y la implementación del módulo de autenticación de la Web Application, detallando la estructuración de rutas, vistas y lógica de dominio en Vue.js. Asimismo, explicó el funcionamiento del pipeline automatizado de integración y entrega continua (CI/CD) para el despliegue del Frontend en la nube.</p>
 <b>AV2:</b><p>Participó en el desarrollo del backend de NovaLeads mediante la elaboración del módulo IdentityAccess, correspondiente a la gestión de identidad y acceso de usuarios dentro de la arquitectura del sistema. Asimismo, contribuyó a la documentación del proyecto mediante el diseño de preguntas para las entrevistas de validación dirigidas a los dos segmentos objetivo: responsables de startups y pymes, y equipos de ventas.</p>
+<b>TB2:</b><p>Participó en la revisión conjunta del informe y compartió observaciones sobre la claridad de las secciones de autenticación y validación. Su aporte a la mejora continua se centró en proponer ajustes puntuales y coordinar su revisión con el equipo, manteniendo la estructura y los acuerdos de trabajo de la entrega anterior.</p>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b>
@@ -232,6 +233,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Sustentó el proceso de descubrimiento de clientes (Needfinding) mediante las entrevistas realizadas, definió los perfiles de usuario (User Personas) y justificó la estrategia de precios SaaS, aportando además en la explicación técnica del desarrollo de la Landing Page.</p>
 <b>TB1:</b><p>Sustentó las correcciones aplicadas a la Landing Page (ajustes de estilos, navegación y diseño responsivo) y explicó la implementación de la arquitectura frontend basada en Domain-Driven Design para el módulo de conversaciones, detallando la separación funcional en capas aplicación, dominio, infraestructura y presentación.</p>
 <b>AV2:</b><p>Colaboró con el equipo en la revisión de las mejoras de la Landing Page y el frontend, así como en la preparación de la base compartida del backend de NovaLeads. Compartió observaciones sobre la relación entre la interfaz y los servicios, apoyando la distribución de responsabilidades para integrar los aportes de los distintos módulos.</p>
+<b>TB2:</b><p>Colaboró con el equipo en la revisión del frontend y su integración con el backend, compartiendo observaciones sobre las validaciones de formularios y la presentación de las conversaciones. Aportó a la mejora continua mediante la discusión de ajustes puntuales, procurando conservar el funcionamiento de las características ya implementadas.</p>
 </td>
 <td colspan="3" align="justify">
 <h4>Retuerto Zapata, Renzo Paul</h4>
@@ -248,6 +250,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Comunicó con eficacia tanto las necesidades operativas de los usuarios como las decisiones técnicas de infraestructura y estándares de código ante el equipo y los evaluadores.<br><br>
 <b>TB1:</b> Comunicó eficazmente la arquitectura técnica detrás del acceso seguro de los usuarios (login/registro) y demostró claridad y fluidez al explicar el flujo de despliegue continuo de la aplicación ante los evaluadores.<br><br>
 <b>AV2:</b> Contribuyó al avance del proyecto mediante su participación en el desarrollo del módulo IdentityAccess del backend y en la elaboración de las preguntas de validación de NovaLeads. Estos aportes permitieron colaborar en el desarrollo técnico de la solución y en la preparación de actividades orientadas a evaluar la experiencia de los usuarios de ambos segmentos objetivo.<br><br>
+<b>TB2:</b> La revisión compartida de sus aportes reforzó la comunicación y la toma de decisiones del equipo. Reconoció que la mejora continua también consiste en revisar lo que ya funciona, conservar las prácticas útiles y acordar ajustes que mantengan la coherencia del proyecto.<br><br>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b> Comunicó con eficacia las decisiones de arquitectura de NovaLeads, justificando la separación de responsabilidades entre los componentes del sistema y los bounded contexts del dominio.<br><br>
@@ -258,6 +261,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Comunicó con claridad los hallazgos de la investigación de usuarios y defendió las decisiones comerciales y logísticas (gestión de configuración) del proyecto ante el equipo y los evaluadores.<br><br>
 <b>TB1:</b> Explicó con claridad las decisiones de refactorización visual en la Landing Page y la estructuración técnica del cliente web.<br><br>
 <b>AV2:</b> Reforzó la comunicación con sus compañeros al revisar las necesidades de integración entre el frontend y el backend. Su participación permitió compartir dificultades y propuestas de mejora, contribuyendo a la toma de decisiones conjunta y a mantener objetivos comunes.<br><br>
+<b>TB2:</b> El intercambio de observaciones favoreció la coordinación de los cambios y el mantenimiento de objetivos comunes. Su participación reforzó la importancia de revisar la experiencia de uso de forma conjunta y comunicar los ajustes antes de incorporarlos a la solución.<br><br>
 </td>
 </tr>
 <tr>
@@ -277,6 +281,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Estructuró y redactó la documentación correspondiente a las secciones 2.3.3. User Journey Mapping, 2.3.4. Empathy Mapping, y 2.4. Big Picture EventStorming, así como las normativas técnicas en 5.1.3. Source Code Style Guide & Conventions y 5.1.4. Software Deployment Configuration.</p>
 <b>TB1:</b><p>Estructuró y documentó el código fuente del flujo de autenticación, detallando las rutas e interfaces de usuario. Además, redactó las evidencias de ejecución del Sprint 2 y la configuración final del entorno de despliegue automatizado (Software Deployment Evidence).</p>
 <b>AV2:</b><p>Desarrolló y organizó el módulo IdentityAccess del backend de NovaLeads, siguiendo la estructura modular establecida para los componentes de la solución. Adicionalmente, estructuró y redactó las preguntas correspondientes a la sección 5.3.1. Diseño de Entrevistas, contemplando las funcionalidades de la plataforma y las necesidades de los dos segmentos objetivo.</p>
+<b>TB2:</b><p>Organizó la revisión de sus aportes documentales, considerando la relación entre las preguntas de validación, las funcionalidades descritas y los objetivos del proyecto. Priorizó ajustes de redacción y consistencia como parte de la mejora continua, sin plantear una reestructuración del contenido desarrollado en la entrega anterior.</p>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b>
@@ -288,6 +293,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Redaccion del análisis de las entrevistas, estructuró la documentación de los User Personas y el análisis competitivo, además de definir las herramientas de Project Management y SCM, contribuyendo también en la codificación y traducción de la Landing Page.</p>
 <b>TB1:</b><p>Documentó las correcciones visuales de la Landing Page y estructuró el código de la arquitectura del frontend aplicando principios de diseño modular y Domain-Driven Design.</p>
 <b>AV2:</b><p>Participó en las correcciones de navegación, traducciones y presentación de la aplicación web. Organizó los componentes Shared, OrganizationManagement y los recursos de traducción del backend.</p>
+<b>TB2:</b><p>Revisó la consistencia entre las validaciones de la interfaz y las respuestas del backend, así como la presentación de mensajes y archivos adjuntos. Organizó los ajustes de mejora continua para comprobar su funcionamiento y mantener la correspondencia entre la aplicación y lo descrito en el informe.</p>
 </td>
 <td colspan="3" align="justify">
 <h4>Retuerto Zapata, Renzo Paul</h4>
@@ -304,6 +310,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Consolidó los entregables de análisis de negocio, modelado de eventos y guías de arquitectura de despliegue en un texto claro, formal y académicamente riguroso.<br><br>
 <b>TB1:</b> Consolidó la documentación técnica del código frontend y la infraestructura de despliegue de manera estructurada, logrando un texto riguroso que permite al equipo y a los revisores replicar o entender la configuración en la nube.<br><br>
 <b>AV2:</b> Contribuyó al cumplimiento de las actividades de la entrega mediante la organización del módulo IdentityAccess y la elaboración de las preguntas de entrevistas de validación. Su participación permitió avanzar en la implementación del backend y en la documentación del Chapter 5, manteniendo una estructura organizada y alineada con los objetivos del proyecto.<br><br>
+<b>TB2:</b> Su participación contribuyó a mantener una documentación organizada y alineada con el trabajo del equipo. La revisión de consistencia permitió orientar la mejora continua hacia ajustes concretos, preservando los avances previos y manteniendo el cumplimiento de las responsabilidades asignadas.<br><br>
 
 <h4>Caldas Garcia, Sergio Ruben</h4>
 <b>AV1:</b> Consolidó la documentación de arquitectura de NovaLeads, incluyendo los diagramas C4, los diagramas de clases por bounded context y el diseño de base de datos, en un documento claro, consistente y alineado con los requerimientos del informe académico.<br><br>
@@ -314,6 +321,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Consolidó la investigación de UX, la estrategia comercial y los lineamientos de gestión de código en un documento formal, riguroso y alineado a los requerimientos del informe académico.<br><br>
 <b>TB1:</b> Consolidó la implementación del código fuente del frontend y las mejoras en la interfaz web bajo estándares limpios, legibles y debidamente estructurados conforme a los requerimientos de la arquitectura del software.<br><br>
 <b>AV2:</b> Sus aportes al frontend, a la estructura compartida del backend y a la preparación de la validación contribuyeron al avance de las actividades del Sprint 3. Fortaleció la organización de sus responsabilidades y reconoció la importancia de coordinar los cambios con el equipo para mantener coherencia entre la implementación y las necesidades de los usuarios.<br><br>
+<b>TB2:</b> La revisión de los flujos de uso contribuyó a consolidar la solución mediante mejoras puntuales en su claridad y consistencia. Reconoció la importancia de comprobar los cambios y mantener alineados el frontend, el backend y la documentación, preservando el trabajo desarrollado por el equipo.<br><br>
 </td>
 </tr>
 </tbody>
