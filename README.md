@@ -2,41 +2,58 @@
 
 <img src="Resources/UPC-Logo.png" alt="Logo-UPC" width="180">
 
-## Universidad Peruana de Ciencias Aplicadas
+Universidad Peruana de Ciencias Aplicadas
 
-**Ingeniería de Software**
+Carrera de Ingeniería de Software
 
-**Ciclo:** 2026-20
-
-**Curso:** Aplicaciones Web
-
-**Sección:** 8074
-
-**Profesor:** Alex Humberto Sánchez Ponce
-
-
-----
-## Informe de Trabajo Final
-Equipo
-### NovaScale
-
-Proyecto
-### NovaLeads
-#### Relación de integrantes
 <br>
 
-| Nombre y Apellidos                | Código     |
-| :-------------------------------- | :--------- |
-| Johan Karl Bottger Salazar       | u202210735 |
-| Sergio Ruben Caldas Garcia      | u202411274 |
-| Lui Mathias Gamero Miranda      | u202419335 |
-| Renzo Paul Retuerto Zapata      | u202320328 |
-| Dario Alberto Romero Vilela      | u202419286|
+**1ASI030**
+
+**Aplicaciones Web**
+
+NRC
+
+**8074**
+
+**Informe del Trabajo final**
+
+Docente
+
+**Alex Humberto Sánchez Ponce**
+
+Equipo
+
+**NovaScale**
+
+Proyecto
+
+**NovaLeads**
+
+<br>
+
+**Integrantes**
+
+**Código     Apellidos y Nombres** 
+
+u202210735 Johan Karl Bottger Salazar
+
+u202411274 Sergio Ruben Caldas Garcia
+
+u202419335 Lui Mathias Gamero Miranda
+
+u202320328 Renzo Paul Retuerto Zapata
+
+u202419286 Dario Alberto Romero Vilela
+
+
+**Periodo 202620**
+
+**Diciembre 2026**
 
 
 </div>
 
-<br><div align="center"><h3> Noviembre 2026</h3></div><br>
 <div style="page-break-after: always;"></div>
 <div style="text-align: justify;"></div>
 
@@ -54,7 +71,8 @@ Proyecto
 | **2.0** | 01/10/2026 | - | Se modificó los capítulos existentes como parte del proceso de mejor continua. |
 | **2.1** | 08/10/2026 | - | Se desarrolló la sección 5.2.2 correspondiente al segundo Sprint. |
 | **3.0** | 12/11/2026 | - | Se modificó los capítulos existentes como parte del proceso de mejor continua.  |
-| **3.1** | 12/11/2026 | - | Se desarrolló la sección 5.2.3 correspondiente al tercer sprint Sprint. |
+| **3.1** | 12/11/2026 | - | Se desarrolló la sección 5.2.3 correspondiente al tercer Sprint. |
+| **4.1** | 1/12/2026 | - | Se desarrolló la sección 5.2.4 correspondiente al cuarto y final Sprint. |
 
 </div>
 <br>
@@ -167,7 +185,7 @@ Proyecto
       - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
       - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
     - [5.2.3. Sprint 3](#523-sprint-3)
-      - [5.2.3.1. Sprint Planning 2](#5231-sprint-planning-3)
+      - [5.2.3.1. Sprint Planning 4](#5231-sprint-planning-3)
       - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
       - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
       - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
@@ -175,6 +193,15 @@ Proyecto
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 3](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -217,6 +244,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Explicó las secciones introductorias y la justificación de la solución propuesta en el pitch inicial del proyecto.</p>
 <b>TB1:</b><p>Definió con liderazgo las tareas a ser realizadas durante el desarrollo de la solución propuesta.</p>
 <b>AV2:</b><p>Organizó el proceso de mejora continua en el documento del proyecto.</p>
+<b>TB2:</b><p>Organizó el proceso de cierre junto al equipo de desarrollo con un objetivo de mejora continua del proyecto.</p>
 
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b><p>Sustentó y explicó de forma clara el análisis de experiencia (User Journey y Empathy Maps), el modelado de negocio (Big Picture EventStorming) y la configuración de despliegue (CI/CD) en la presentación audiovisual del proyecto. Además, formuló y condujo entrevistas directas con stakeholders del equipo de ventas.</p>
@@ -247,6 +275,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Comunicó eficazmente el problema inicial y cómo la solución se alinea con los objetivos del cliente.<br><br>
 <b>TB1:</b> Comunicó de manera precisa el flujo de trabajo y sustentó las decisiones tomadas.<br><br>
 <b>AV2:</b> Comunicó y organizó efectivamente las áreas de mejora continua del documento del proyecto.<br><br>
+<b>TB2:</b><p>Comúnicó efectivamente la organización final del proyecto para el cierre de artefactos y documentación</p>
                                                                                                  
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b> Comunicó con eficacia tanto las necesidades operativas de los usuarios como las decisiones técnicas de infraestructura y estándares de código ante el equipo y los evaluadores.<br><br>
@@ -280,6 +309,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Explicó las secciones introductorias y la justificación de la solución propuesta en el pitch inicial del proyecto.</p>
 <b>TB1:</b><p>Definió y comunicó con liderazgo las tareas necesarias para los objetivos establecidos.</p>
 <b>AV2:</b><p>Estructuró el desarrollo del tercer sprint del proyecto, para los objetivos definidos.</p>  
+<b>AV2:</b><p>Participó activamente en el planeamiento del cierre del proyecto según los objetivos definidos.</p>  
+
 
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b><p>Estructuró y redactó la documentación correspondiente a las secciones 2.3.3. User Journey Mapping, 2.3.4. Empathy Mapping, y 2.4. Big Picture EventStorming, así como las normativas técnicas en 5.1.3. Source Code Style Guide & Conventions y 5.1.4. Software Deployment Configuration.</p>
@@ -311,6 +342,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Comunicó eficazmente el problema inicial y cómo la solución se alinea con los objetivos del cliente.<br><br>
 <b>TB1:</b> Solidificó los artefactos del proyecto según la estructura Ágil de la solución.<br><br>
 <b>AV2:</b> Concretó el desarrollo del tercer sprint.<br><br>
+<b>TB2:</b> Llevó a cabo el cierre efectivo del proyecto según la estructura ágil y los objetivos establecidos en cada iteración.<br><br>
 
 <h4>Romero Vilela, Dario Alberto</h4>
 <b>AV1:</b> Consolidó los entregables de análisis de negocio, modelado de eventos y guías de arquitectura de despliegue en un texto claro, formal y académicamente riguroso.<br><br>
