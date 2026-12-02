@@ -208,9 +208,10 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <td colspan="3">Trabaja en equipo para proporcionar liderazgo en forma conjunta.</td>
 <td colspan="3" align="justify">
 <h4>Retuerto Zapata, Renzo Paul</h4>
-<b>AV1:</b><p>Sustentó y explicó de forma clara el diseño de la interfaz de usuario (UI), los flujos de interacción de las aplicaciones y la arquitectura orientada a dominios (EventStorming) ante el equipo y los evaluadores.</p>
-<b>TB1:</b><p>Sustentó la implementación de componentes clave del frontend de la Web Application (módulo de gestión de prospectos y pipeline de ventas), detallando la integración de la UI con la arquitectura modular en Vue.js, el uso de componentes de interfaz y el consumo de los endpoints RESTful para la sincronización de datos en tiempo real.</p>
-<b>AV2:</b><p>Lideró la integración técnica entre el frontend en Vue.js y los nuevos Web Services (RESTful API) desarrollados en ASP.NET Core. Además, coordinó la estructura y grabación de los videos About-the-Product y About-the-Team, guiando a sus compañeros en la presentación de funcionalidades y testimonios técnicos.</p>
+<b>AV1:</b><p>Estructuró y redactó la documentación correspondiente al diseño de interfaces (Landing Page y aplicaciones web), wireframes, wireflows, prototipos y el Design-Level EventStorming.</p>
+<b>TB1:</b><p>Codificó y estructuró las vistas y componentes principales de la aplicación web aplicando los lineamientos de diseño UI/UX acordados. Asimismo, redactó y documentó las evidencias de desarrollo (Development Evidence for Sprint Review) y ejecución correspondientes a las User Stories asignadas para el Sprint 2.</p>
+<b>AV2:</b><p>Planificó las tareas de consumo de la API durante el Sprint 3 y apoyó en la estructuración de la sección de Validación. Asumió la responsabilidad de consolidar los entregables audiovisuales de retrospectiva y promoción, asegurando que todos los integrantes participaran de forma equitativa.</p>
+<b>TB2:</b><p>Ejecutó los ajustes finales en el módulo de gestión de leads y en la integración con la API desplegada, verificando la estabilidad de los flujos principales y actualizando las evidencias técnicas, conclusiones y enlaces finales del informe.</p>
     
 <h4>Bottger Salazar, Johan Karl</h4>
 <b>AV1:</b><p>Explicó las secciones introductorias y la justificación de la solución propuesta en el pitch inicial del proyecto.</p>
@@ -271,6 +272,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b><p>Estructuró y redactó la documentación correspondiente al diseño de interfaces (Landing Page y aplicaciones web), wireframes, wireflows, prototipos y el Design-Level EventStorming.</p>
 <b>TB1:</b><p>Codificó y estructuró las vistas y componentes principales de la aplicación web aplicando los lineamientos de diseño UI/UX acordados. Asimismo, redactó y documentó las evidencias de desarrollo (Development Evidence for Sprint Review) y ejecución correspondientes a las User Stories asignadas para el Sprint 2.</p>
 <b>AV2:</b><p>Planificó las tareas de consumo de la API durante el Sprint 3 y apoyó en la estructuración de la sección de Validación. Asumió la responsabilidad de consolidar los entregables audiovisuales de retrospectiva y promoción, asegurando que todos los integrantes participaran de forma equitativa.</p>
+<b>TB2:</b><p>Ejecutó los ajustes finales en el módulo de gestión de leads y en la integración con la API desplegada, verificando la estabilidad de los flujos principales y actualizando las evidencias técnicas, conclusiones y enlaces finales del informe.</p>
 
 <h4>Bottger Salazar, Johan Karl</h4>
 <b>AV1:</b><p>Explicó las secciones introductorias y la justificación de la solución propuesta en el pitch inicial del proyecto.</p>
@@ -300,6 +302,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <b>AV1:</b> Consolidó los entregables de diseño visual, prototipado y arquitectura de software en un texto claro, formal y académicamente riguroso.<br><br>
 <b>TB1:</b> Consolidó el código del frontend y la documentación técnica del sprint de manera ordenada y oportuna, asegurando el cumplimiento de los estándares de código, la calidad de la interfaz y los objetivos planificados dentro del equipo de desarrollo.<br><br>
 <b>AV2:</b> Consolidó los entregables de video y el código de integración del Sprint 3 de manera organizada, apoyando a sus compañeros en la resolución de conflictos técnicos y manteniendo un ritmo de trabajo constante para cumplir los objetivos de la iteración a tiempo.<br><br>
+<b>TB2:</b> Logró cerrar el ciclo de desarrollo e integración de manera ordenada, garantizando que la solución web desplegada cumpla con los objetivos funcionales, visuales y de calidad acordados por el equipo.<br><br>
 
 <h4>Bottger Salazar, Johan Karl</h4>
 <b>AV1:</b> Comunicó eficazmente el problema inicial y cómo la solución se alinea con los objetivos del cliente.<br><br>
