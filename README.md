@@ -2066,12 +2066,126 @@ Se incluye la evidencia de despliegue:
 URL Backend (considerar startup): [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
 
 #### 5.2.3.8. Team Collaboration Insights for Sprint Review
-Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 2:
+Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 3:
 
 <img src="Resources/Chapter5/sprint3/collab1.png"/>
 <img src="Resources/Chapter5/sprint3/collab2.png"/>
 
 
+
+
+### 5.2.4. Sprint 4
+En esta sección se registra y explica el avance obtenido durante el cuarto y último ciclo de desarrollo (Sprint 4), abarcando la mejora de los productos de software finales, la validación y el trabajo colaborativo del equipo. Se incluyen los detalles de planificación, los líderes de cada aspecto, el backlog comprometido y las evidencias de ejecución, documentación y despliegue del trabajo completado.
+
+#### 5.2.4.1. Sprint Planning 4
+Durante esta sesión, se seleccionaron las Historias de Usuario más prioritarias del Product Backlog para definir el objetivo central de la iteración. A continuación, se presenta el cuadro resumen con los detalles y acuerdos de esta reunión:
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-16 |
+| **Time** | 21:00 PM |
+| **Location** | Reunión virtual (Google Meet) |
+| **Prepared By** | Bottger Salazar, Johan Karl |
+| **Attendees (to planning meeting)** | Johan, Renzo, Sergio, Lui, Dario |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 el equipo logró completar la primera versión funcional del backend web service y una nueva versión de los artefactos previamente entregados. Se cumplió el objetivo principal del sprint de la primera plataforma web service operacional de NovaLeads. |
+| **Sprint 3 Retrospective Summary** | La comunicación entre integrantes fue constante y facilitó la integración temprana. Mantener documentación y estándares técnicos actualizados durante el sprint. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Contexto:** El equipo decidió enfocar el trabajo en el desarrollo de funcionalidades finales y la mejora continua de artefactos. <br><br> **Sprint Goal:**<br>*"Our focus is on delivering a final polished version of the NovaLeads system while improving the quality, usability, and stability of artifacts created during previous sprints.
+We believe this delivers a more complete digital experience to administrators and prospective customers by providing a final fully functional array of services.
+This will be confirmed when users can access the fully deployed service through our frontend, navigate the improved Landing Page and frontend web application without usability issues, and interact successfully over the first backend modules in a production-like environment."* |
+| **Sprint 4 Velocity** |  108 Story Points. (Velocidad estimada basada en la capacidad inicial del equipo para configurar los entornos). |
+| **Sum of Story Points** |  108 Story Points. |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección se presenta la **Leadership-and-Collaboration Matrix (LACX)**. Esta matriz detalla los líderes (L) y colaboradores (C) para cada aspecto clave del Sprint, asegurando una comunicación clara y una distribución de responsabilidades eficiente para el proyecto. La organización está directamente relacionada con la selección de tareas (*tasks*) que se desarrollarán durante el Sprint.
+
+| Team Member (First Name, Last Name) | GitHub Username | ConversationManagement | Documentation| ContinuousImprovement | ProductPresentation | QA & Deployment |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Lui Mathias Gamero Miranda | lug07m | L | C | C | C | L |
+| Dario Alberto Romero Vilela | patatitis9-alt | C | L | C | C | C |
+| Johan Karl Bottger Salazar | Deskjobo | C | C | C | C | L |
+| Sergio Ruben Caldas Garcia | Sergiocaldas10 | C | C | L | C | C |
+| Renzo Paul Retuerto Zapata | Renzoocf | C | C | C | L | C |
+
+#### 5.2.4.3. Sprint Backlog 4
+Durante el cuarto y último sprint, el equipo se centró en desarrollar la versión final de los productos, organizando y distribuyendo tareas en el tablero de Sprint de acuerdo con las habilidades de cada integrante.
+
+##### Sprint 4 - Tareas Asignadas
+
+| User Story | Título | Work-Item / Task | Título | Descripción | Est. (Hrs) | Asignado | Status |
+| :--- | :--- | :--- | :--- | :--- | ---: | :--- | :--- |
+| HU-14 | Creación automática de contactos | T-01 | Mejorar recepción de mensajes de email | Revisar y optimizar el procesamiento de mensajes entrantes recibidos mediante la integración de correo electrónico. | 4 | Renzo | To Do |
+| HU-14 | Creación automática de contactos | T-02 | Optimizar identificación de contactos existentes | Mejorar la búsqueda de contactos para identificar si el remitente ya se encuentra registrado en el sistema. | 4 | Dario | To Do |
+| HU-14 | Creación automática de contactos | T-03 | Mejorar creación automática de contactos | Optimizar el registro automático de contactos nuevos utilizando la información disponible del mensaje recibido. | 4 | Renzo | To Do |
+| HU-14 | Creación automática de contactos | T-04 | Validar persistencia y consistencia de contactos | Ejecutar pruebas para verificar que los contactos nuevos se registren correctamente y que los existentes se conserven. | 4 | Dario | To Do |
+| HU-15 | Visualización de conversaciones | T-05 | Mejorar consulta de conversaciones | Optimizar la recuperación de conversaciones vinculadas a los contactos del vendedor autenticado. | 4 | Johan | To Do |
+| HU-15 | Visualización de conversaciones | T-06 | Optimizar consulta del historial de mensajes | Mejorar la recuperación del historial de mensajes correspondiente a una conversación seleccionada. | 4 | Lui | To Do |
+| HU-15 | Visualización de conversaciones | T-07 | Validar acceso al historial de conversaciones | Implementar y verificar las restricciones de acceso para que cada vendedor consulte únicamente las conversaciones autorizadas. | 4 | Johan | To Do |
+| HU-15 | Visualización de conversaciones | T-08 | Ejecutar pruebas de historial de mensajes | Verificar la correcta recuperación del historial y el comportamiento ante conversaciones sin mensajes registrados. | 4 | Lui | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-09 | Mejorar detección de nuevos mensajes | Optimizar el procesamiento de mensajes entrantes para identificar oportunamente nuevas comunicaciones. | 4 | Johan | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-10 | Mejorar generación de notificaciones | Optimizar la generación de notificaciones asociadas a los nuevos mensajes recibidos. | 4 | Sergio | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-11 | Validar destinatarios de notificaciones | Verificar que las notificaciones se generen únicamente para los usuarios autorizados a recibir los mensajes de la conversación. | 4 | Johan | To Do |
+| HU-16 | Notificación de nuevos mensajes | T-12 | Ejecutar pruebas de notificaciones | Validar la generación y asociación de notificaciones ante la recepción de nuevos mensajes en conversaciones activas. | 4 | Sergio | To Do |
+| HU-17 | Temporizador de conversaciones | T-13 | Mejorar cálculo del tiempo sin respuesta | Optimizar el cálculo del tiempo transcurrido desde la recepción de un mensaje pendiente de respuesta. | 4 | Sergio | To Do |
+| HU-17 | Temporizador de conversaciones | T-14 | Validar actualización del temporizador | Verificar que el tiempo pendiente se actualice correctamente mientras la conversación no recibe una respuesta del vendedor. | 4 | Renzo | To Do |
+| HU-17 | Temporizador de conversaciones | T-15 | Mejorar identificación de mensajes pendientes | Optimizar la identificación de conversaciones que tienen mensajes recibidos pendientes de respuesta. | 4 | Sergio | To Do |
+| HU-17 | Temporizador de conversaciones | T-16 | Ejecutar pruebas del temporizador | Validar el cálculo y la información proporcionada por el temporizador en diferentes estados de conversación. | 4 | Renzo | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-17 | Mejorar cálculo de prioridad automática | Optimizar la asignación de prioridad según el tiempo transcurrido sin respuesta y el umbral configurado. | 4 | Dario | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-18 | Mejorar actualización de prioridades | Optimizar la actualización de la prioridad de las conversaciones cuando se supera el tiempo establecido. | 4 | Sergio | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-19 | Validar asignación de prioridades | Verificar que las conversaciones reciban la prioridad correspondiente al superar el umbral de tiempo definido. | 4 | Dario | To Do |
+| HU-18 | Prioridad automática de conversaciones | T-20 | Ejecutar pruebas de prioridad automática | Probar el comportamiento de las prioridades en conversaciones con y sin mensajes pendientes de respuesta. | 4 | Sergio | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-21 | Mejorar ordenamiento de conversaciones | Optimizar la consulta y presentación de conversaciones según los criterios de ordenamiento disponibles. | 4 | Lui | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-22 | Optimizar filtros por prioridad y etiquetas | Mejorar las consultas para filtrar conversaciones según su prioridad y las etiquetas asociadas. | 4 | Renzo | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-23 | Mejorar filtrado de conversaciones por vendedor | Optimizar la consulta de conversaciones asignadas a vendedores específicos, considerando los permisos del usuario dueño. | 4 | Lui | To Do |
+| HU-19 | Ordenamiento y filtrado de conversaciones | T-24 | Ejecutar pruebas de filtros y ordenamiento | Validar los resultados de las consultas utilizando diferentes combinaciones de prioridad, etiquetas y vendedor. | 4 | Renzo | To Do |
+| TS-05 | API de conversaciones | T-25 | Mejorar endpoints de consulta de conversaciones | Optimizar los endpoints RESTful para consultar conversaciones y recuperar el historial de mensajes asociado a los contactos. | 4 | Johan | To Do |
+| TS-05 | API de conversaciones | T-26 | Validar autorización y respuestas de la API | Ejecutar pruebas de acceso autorizado y no autorizado, así como de conversaciones inexistentes, verificando las respuestas HTTP correspondientes. | 4 | Lui | To Do |
+| TS-07 | Manejo de errores y respuestas HTTP | T-27 | Mejorar manejo estandarizado de errores | Revisar y optimizar el manejo centralizado de excepciones y las respuestas HTTP de los servicios de mensajería y conversaciones. | 4 | Dario | To Do |
+
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+El principal avance durante el Sprint 4 fue la mejora continua de los artefactos desarrollados a lo largo del ciclo de vida del producto del Backend Web Services del producto. 
+A continuación, se presentan los commits más importantes del Sprint, los cuales muestran el ciclo de vida del proyecto, y toda la información que se usó para el desarrollo.
+
+| Repository | Branch | Commit ID | Message | Body | Commit Date  |
+|---|---|---|---|---|---|
+| novascale-webapp | develop | e4d04e0478f7a3927c0f355e9ebdcc8a63ed664b | feat(conversations): integrate Gmail messaging and improve form validation | - | 26-11-2026 |
+| novascale-platform | develop | 59683bdf1c46771ea3a9767fc2efcc3e9cf81773 | feat(conversations): integrate Gmail messaging and improve validation | - | 26-11-2026 |
+
+
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+Se incluyen capturas detalladas de la ejecución del feature Conversation como evidencia.
+
+<img src="Resources/Chapter5/sprint4/execution1.png"/>
+<img src="Resources/Chapter5/sprint4/execution2.png"/>
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+Se incluyen capturas detalladas de la documentación del Backend Web Services. Se utilizó Scalar para la documentación de servicios.
+
+<img src="Resources/Chapter5/sprint4/services1.png"/>
+
+Url backend con documentación en scalar : [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+El despliegue del Backend Web Service se realizó en el servicio de Render, se seleccionó esta alternativa debido a su rapidez de despliegue y accesibilidad. La base de datos se desplegó en Aiven debido a su accesibilidad en costo para el alcance del proyecto y facilidad de anclaje. Además, se renovó el despliegue de los artefactos existentes: Landing Page, Frontend Web Application.
+
+Se incluye la evidencia de despliegue:
+
+<img src="Resources/Chapter5/sprint4/deployment1.png"/>
+<img src="Resources/Chapter5/sprint4/deployment2.png"/>
+
+URL Backend (considerar startup): [https://novascale-platform.onrender.com/scalar](https://novascale-platform.onrender.com/scalar)
+
+#### 5.2.4.8. Team Collaboration Insights for Sprint Review
+Durante el transcurso de este sprint, todos los miembros participaron de forma activa y constante en la creación de las tareas asignadas. A continuación todos los analíticos que nos proporciona Github, en su apartado de Insights, sobre la colaboración del equipo durante el Sprint 4:
+
+<img src="Resources/Chapter5/sprint3/collab1.png"/>
+<img src="Resources/Chapter5/sprint3/collab2.png"/>
 
 
 
